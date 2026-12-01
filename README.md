@@ -16,7 +16,7 @@ RMS dihitung pada frame 10 ms dengan hop 5 ms. Ambang deteksi mengikuti median d
 
 ## Cara menjalankan
 
-**Google Colab.** Buka notebook dari [folder Drive proyek](https://drive.google.com/drive/folders/1_6DkM6ktDnaLi70yG2EX8kMhnQQ71XEt). Jalankan **Runtime → Run all** pada Minggu 1, kemudian Minggu 2, lalu Minggu 3. Izinkan *mount* Drive ketika diminta. Ketiganya memakai satu folder proyek dengan subfolder `data/` dan `outputs/`. Jika lokasi Drive berbeda, sesuaikan `DEFAULT_DIR` pada cell **Lokasi proyek dan ekstraksi data**.
+**Google Colab.** Buka notebook dari [folder Drive proyek](https://drive.google.com/drive/folders/1_6DkM6ktDnaLi70yG2EX8kMhnQQ71XEt). Jalankan **Runtime → Run all** pada Minggu 1, kemudian Minggu 2, lalu Minggu 3. Izinkan *mount* Drive ketika diminta. Di Drive, masukan dan keluaran ada di `DATA DAN HASIL/data/` dan `DATA DAN HASIL/outputs/`. Salinan lokal GitHub juga mendukung subfolder `data/` dan `outputs/` di akar proyek. Jika lokasi Drive berbeda, sesuaikan `DEFAULT_DIR` pada cell **Lokasi proyek dan ekstraksi data**.
 
 **Jupyter lokal.** Dari direktori repositori, instal dependensi dan buka JupyterLab.
 
