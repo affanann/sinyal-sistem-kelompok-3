@@ -41,7 +41,7 @@ Bukti lengkap tersedia di [ringkasan hipotesis](outputs/08_ringkasan/ringkasan_h
 
 - [Laporan akhir Word](Laporan/Laporan_Kelompok3_Topik3.docx)
 - [PowerPoint 15 slide](Presentasi/Presentasi_Minggu_3_Kelompok_3.pptx) dan [PDF cadangan](Presentasi/Presentasi_Minggu_3_Kelompok_3.pdf)
-- [Naskah baca langsung](Presentasi/Naskah_Presentasi_Minggu_3.docx), dengan panduan menjelaskan grafik, demo, dan tanya jawab setelah naskah
+- [Naskah baca langsung (PDF)](Presentasi/Naskah_Presentasi_Minggu_3.pdf) dan [versi Word](Presentasi/Naskah_Presentasi_Minggu_3.docx), dengan panduan menjelaskan grafik, demo, dan tanya jawab setelah naskah
 - [Data dan inventaris](data/)
 
 Audio dan inventaris berasal dari [USDA Bug Bytes](https://doi.org/10.15482/USDA.ADC/1504600). CSV kepadatan, getaran, dan kamus kolom berasal dari [USDA Beetle Vibration Data](https://doi.org/10.15482/USDA.ADC/32663844.v1).
