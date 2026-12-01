@@ -1,0 +1,7 @@
+﻿skenario,uji,variabel,kelompok,k,n,statistik,p_value,ukuran_efek,nilai_efek,besar_efek,keputusan
+spesies hama gudang,Kruskal-Wallis,Frek_dominan (Hz),Spesies,5,1081,459.3303,4.175093154471932e-98,epsilon^2,0.4232,besar,Signifikan (H0 ditolak)
+spesies hama gudang,Kruskal-Wallis,RMS_event,Spesies,5,1081,523.1125,6.711139599202441e-112,epsilon^2,0.4824,besar,Signifikan (H0 ditolak)
+jenis sensor (hama gudang),Kruskal-Wallis,Frek_dominan (Hz),Sensor,6,1081,353.1995,3.5828295675301506e-74,epsilon^2,0.3239,besar,Signifikan (H0 ditolak)
+jenis sensor (hama gudang),Kruskal-Wallis,RMS_event,Sensor,6,1081,256.2913,2.454957869860686e-53,epsilon^2,0.2338,sedang,Signifikan (H0 ditolak)
+kategori rekaman A-I (pembanding),Kruskal-Wallis,Frek_dominan (Hz),Kategori,9,4843,1037.0479,1.501676991893682e-218,epsilon^2,0.2129,sedang,Signifikan (H0 ditolak)
+kategori rekaman A-I (pembanding),Kruskal-Wallis,RMS_event,Kategori,9,4843,759.9828,8.638376018425927e-159,epsilon^2,0.1556,sedang,Signifikan (H0 ditolak)

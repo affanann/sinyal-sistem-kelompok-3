@@ -1,0 +1,3 @@
+﻿uji,variabel,kelompok,k,n,statistik,p_value,ukuran_efek,nilai_efek,besar_efek,keputusan
+Friedman,Kenaikan_SNR_dB,SNR_dB,4,20,60.0,5.878230727906919e-13,Kendall W,1.0,besar,Signifikan (H0 ditolak)
+Friedman,F1_event,Metode,4,80,68.9222,7.261528483360143e-15,Kendall W,0.2872,kecil,Signifikan (H0 ditolak)

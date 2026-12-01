@@ -1,0 +1,41 @@
+﻿skenario,variabel,kelompok,n,Shapiro_W,Shapiro_p,normal,Levene_p_semua
+spesies hama gudang,Frek_dominan (Hz),Blattella germanica,185,0.8173,5.877085553992563e-14,False,3.9231508276687746e-73
+spesies hama gudang,Frek_dominan (Hz),Plodia interpunctella,233,0.4108,5.827596421604057e-27,False,3.9231508276687746e-73
+spesies hama gudang,Frek_dominan (Hz),Prostephanus truncatus,208,0.6683,5.740355599925019e-20,False,3.9231508276687746e-73
+spesies hama gudang,Frek_dominan (Hz),Sitophilus oryzae,258,0.8899,9.523792353506247e-13,False,3.9231508276687746e-73
+spesies hama gudang,Frek_dominan (Hz),Sitophilus zeamais,197,0.6198,1.085694733022413e-20,False,3.9231508276687746e-73
+spesies hama gudang,RMS_event,Blattella germanica,185,0.5252,3.6877868639291073e-22,False,3.985397954151997e-30
+spesies hama gudang,RMS_event,Plodia interpunctella,233,0.8385,7.508924159908799e-15,False,3.985397954151997e-30
+spesies hama gudang,RMS_event,Prostephanus truncatus,208,0.5496,6.933117601270698e-23,False,3.985397954151997e-30
+spesies hama gudang,RMS_event,Sitophilus oryzae,258,0.8789,1.8831855561677307e-13,False,3.985397954151997e-30
+spesies hama gudang,RMS_event,Sitophilus zeamais,197,0.7663,2.06484618184518e-16,False,3.985397954151997e-30
+jenis sensor (hama gudang),Frek_dominan (Hz),Akselerometer,240,0.5159,3.2645469344370694e-25,False,0.04576870171487564
+jenis sensor (hama gudang),Frek_dominan (Hz),Mikrofon,590,0.6947,2.6553861687957433e-31,False,0.04576870171487564
+jenis sensor (hama gudang),Frek_dominan (Hz),PVDF,75,0.9111,6.294426979726242e-05,False,0.04576870171487564
+jenis sensor (hama gudang),Frek_dominan (Hz),Piezoelektrik,148,0.7817,1.4150750227385833e-13,False,0.04576870171487564
+jenis sensor (hama gudang),Frek_dominan (Hz),Ultrasonik 30 kHz,7,0.8065,0.047521279984391505,False,0.04576870171487564
+jenis sensor (hama gudang),Frek_dominan (Hz),Ultrasonik 40 kHz,21,0.6867,1.8894982184975426e-05,False,0.04576870171487564
+jenis sensor (hama gudang),RMS_event,Akselerometer,240,0.6647,1.6173108125894998e-21,False,2.08713304541173e-07
+jenis sensor (hama gudang),RMS_event,Mikrofon,590,0.8661,4.719776840488148e-22,False,2.08713304541173e-07
+jenis sensor (hama gudang),RMS_event,PVDF,75,0.6124,9.085587656439298e-13,False,2.08713304541173e-07
+jenis sensor (hama gudang),RMS_event,Piezoelektrik,148,0.9404,6.525657000749975e-06,False,2.08713304541173e-07
+jenis sensor (hama gudang),RMS_event,Ultrasonik 30 kHz,7,0.9327,0.5739107553867465,True,2.08713304541173e-07
+jenis sensor (hama gudang),RMS_event,Ultrasonik 40 kHz,21,0.8772,0.012941792386721778,False,2.08713304541173e-07
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),A,1081,0.7283,1.1054954544654784e-38,False,3.072467763029078e-146
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),B,1058,0.7355,5.679676125972119e-38,False,3.072467763029078e-146
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),C,59,0.8869,5.167932931729284e-05,False,3.072467763029078e-146
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),D,1516,0.8484,8.453271935298873e-36,False,3.072467763029078e-146
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),E,12,0.9164,0.25763455043492445,True,3.072467763029078e-146
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),F,766,0.7326,2.7385331206049795e-33,False,3.072467763029078e-146
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),G,92,0.5782,7.549343263416515e-15,False,3.072467763029078e-146
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),H,141,0.7884,5.411860344001526e-13,False,3.072467763029078e-146
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),I,118,0.6666,5.3087676248175784e-15,False,3.072467763029078e-146
+kategori rekaman A-I (pembanding),RMS_event,A,1081,0.8726,8.543813822893064e-29,False,1.1173261632994278e-70
+kategori rekaman A-I (pembanding),RMS_event,B,1058,0.6465,4.067174005896342e-42,False,1.1173261632994278e-70
+kategori rekaman A-I (pembanding),RMS_event,C,59,0.6718,3.287763120021609e-10,False,1.1173261632994278e-70
+kategori rekaman A-I (pembanding),RMS_event,D,1516,0.6653,1.6949283203200498e-47,False,1.1173261632994278e-70
+kategori rekaman A-I (pembanding),RMS_event,E,12,0.5551,4.642719385473448e-05,False,1.1173261632994278e-70
+kategori rekaman A-I (pembanding),RMS_event,F,766,0.7589,5.626363502714719e-32,False,1.1173261632994278e-70
+kategori rekaman A-I (pembanding),RMS_event,G,92,0.8627,9.507652571694887e-08,False,1.1173261632994278e-70
+kategori rekaman A-I (pembanding),RMS_event,H,141,0.66,1.2901920990224349e-16,False,1.1173261632994278e-70
+kategori rekaman A-I (pembanding),RMS_event,I,118,0.9456,0.00011881792762905453,False,1.1173261632994278e-70

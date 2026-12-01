@@ -1,0 +1,2 @@
+﻿File,SR_asli (Hz),Durasi (s),Jumlah_event,RMS_mean,RMS_max,Threshold,Frekuensi_dominan (Hz),Pita_dominan,Spectral_centroid (Hz)
+D12-rhinostrid-3beetles.wav,44100,16.39,66,0.014961,0.36253,0.026382,601.7,0-1 kHz,1271.8

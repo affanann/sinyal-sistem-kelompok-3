@@ -1,0 +1,13 @@
+﻿SNR_dB,uji,pengujian,n,median_selisih,mu_H0,alternatif,statistik,p_value,ukuran_efek,nilai_efek,besar_efek,keputusan
+-5,Wilcoxon signed-rank,Kenaikan SNR > 3 dB,20,1.1307,3.0,greater,48.0,0.9833375743111925,r rank-biserial,-0.5429,besar,Tidak signifikan (H0 diterima)
+-5,Wilcoxon signed-rank,Recall event SS > 0.9,20,0.3135,0.9,greater,10.0,0.9998055698536441,r rank-biserial,-0.9048,besar,Tidak signifikan (H0 diterima)
+-5,Wilcoxon signed-rank,Recall event SS vs baseline,20,0.0,0.0,two-sided,57.0,0.8646775535945274,r rank-biserial,0.05,sangat kecil,Tidak signifikan (H0 diterima)
+0,Wilcoxon signed-rank,Kenaikan SNR > 3 dB,20,-2.8919,3.0,greater,12.0,0.9997419333750202,r rank-biserial,-0.8857,besar,Tidak signifikan (H0 diterima)
+0,Wilcoxon signed-rank,Recall event SS > 0.9,20,0.6781,0.9,greater,12.0,0.999742224082502,r rank-biserial,-0.8857,besar,Tidak signifikan (H0 diterima)
+0,Wilcoxon signed-rank,Recall event SS vs baseline,20,0.008,0.0,two-sided,67.0,0.6528726765278284,r rank-biserial,0.1242,kecil,Tidak signifikan (H0 diterima)
+5,Wilcoxon signed-rank,Kenaikan SNR > 3 dB,20,-7.5141,3.0,greater,4.0,0.999918679242385,r rank-biserial,-0.9619,besar,Tidak signifikan (H0 diterima)
+5,Wilcoxon signed-rank,Recall event SS > 0.9,20,0.8637,0.9,greater,50.0,0.9799954352141835,r rank-biserial,-0.5238,besar,Tidak signifikan (H0 diterima)
+5,Wilcoxon signed-rank,Recall event SS vs baseline,20,0.0,0.0,two-sided,80.0,0.83172607421875,r rank-biserial,-0.0643,sangat kecil,Tidak signifikan (H0 diterima)
+10,Wilcoxon signed-rank,Kenaikan SNR > 3 dB,20,-12.433,3.0,greater,0.0,0.9999557754248939,r rank-biserial,-1.0,besar,Tidak signifikan (H0 diterima)
+10,Wilcoxon signed-rank,Recall event SS > 0.9,20,0.9068,0.9,greater,72.0,0.8913223235195538,r rank-biserial,-0.3143,sedang,Tidak signifikan (H0 diterima)
+10,Wilcoxon signed-rank,Recall event SS vs baseline,20,-0.0207,0.0,two-sided,27.0,0.019066846164642194,r rank-biserial,-0.6471,besar,Signifikan (H0 ditolak)

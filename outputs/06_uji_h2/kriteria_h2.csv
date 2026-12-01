@@ -1,0 +1,4 @@
+﻿SNR_dB,Median_kenaikan_SNR_dB,Mean_kenaikan_SNR_dB,Kenaikan>=3dB,Mean_recall_SS,Mean_recall_baseline,Recall>=0.9,Memenuhi_H2
+0,-2.892,-3.48,False,0.591,0.584,False,False
+5,-7.514,-7.728,False,0.773,0.783,False,False
+10,-12.433,-12.419,False,0.847,0.909,False,False

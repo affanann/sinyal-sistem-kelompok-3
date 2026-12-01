@@ -1,0 +1,41 @@
+﻿skenario,variabel,Spesies,n,median,mean,std,q1,q3,Sensor,Kategori
+spesies hama gudang,Frek_dominan (Hz),Blattella germanica,185,593.8,1191.9832,921.0296,516.7,2005.4,,
+spesies hama gudang,Frek_dominan (Hz),Plodia interpunctella,233,468.8,606.2159,383.6928,464.0,765.6,,
+spesies hama gudang,Frek_dominan (Hz),Prostephanus truncatus,208,640.6,1317.6077,1481.6552,496.1,933.55,,
+spesies hama gudang,Frek_dominan (Hz),Sitophilus oryzae,258,4890.6,4320.5574,2275.4711,2093.8,6535.175,,
+spesies hama gudang,Frek_dominan (Hz),Sitophilus zeamais,197,562.5,1194.5574,1537.7553,343.8,734.4,,
+spesies hama gudang,RMS_event,Blattella germanica,185,0.0051,0.0102,0.0134,0.0041,0.0092,,
+spesies hama gudang,RMS_event,Plodia interpunctella,233,0.0465,0.0608,0.0374,0.0307,0.0768,,
+spesies hama gudang,RMS_event,Prostephanus truncatus,208,0.028,0.0352,0.0215,0.0253,0.0363,,
+spesies hama gudang,RMS_event,Sitophilus oryzae,258,0.0328,0.038,0.0223,0.0189,0.051,,
+spesies hama gudang,RMS_event,Sitophilus zeamais,197,0.0525,0.0595,0.024,0.045,0.0659,,
+jenis sensor (hama gudang),Frek_dominan (Hz),,240,468.8,1329.7312,1916.0561,466.1,1175.8,Akselerometer,
+jenis sensor (hama gudang),Frek_dominan (Hz),,590,593.8,1237.1307,1351.6479,500.0,1933.6,Mikrofon,
+jenis sensor (hama gudang),Frek_dominan (Hz),,75,6187.5,5851.8773,1308.2878,5085.95,6734.4,PVDF,
+jenis sensor (hama gudang),Frek_dominan (Hz),,148,1640.65,2177.6014,1704.4387,906.2,2445.325,Piezoelektrik,
+jenis sensor (hama gudang),Frek_dominan (Hz),,7,5359.4,6191.9714,1330.8175,5203.15,7476.55,Ultrasonik 30 kHz,
+jenis sensor (hama gudang),Frek_dominan (Hz),,21,6671.9,6299.8571,1193.6393,6296.9,7015.6,Ultrasonik 40 kHz,
+jenis sensor (hama gudang),RMS_event,,240,0.031,0.0427,0.0338,0.0244,0.0458,Akselerometer,
+jenis sensor (hama gudang),RMS_event,,590,0.0299,0.0355,0.0283,0.0109,0.05,Mikrofon,
+jenis sensor (hama gudang),RMS_event,,75,0.0178,0.022,0.0115,0.016,0.0224,PVDF,
+jenis sensor (hama gudang),RMS_event,,148,0.07,0.0699,0.0252,0.0495,0.0816,Piezoelektrik,
+jenis sensor (hama gudang),RMS_event,,7,0.0814,0.0854,0.0127,0.0777,0.0906,Ultrasonik 30 kHz,
+jenis sensor (hama gudang),RMS_event,,21,0.0505,0.0523,0.0076,0.0463,0.0566,Ultrasonik 40 kHz,
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,1081,671.9,1837.0575,2063.2449,468.8,2437.5,,A
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,1058,921.9,1488.3232,1592.9457,421.9,1625.0,,B
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,59,3984.4,3825.4763,1454.6371,3531.25,4804.7,,C
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,1516,1796.9,2724.9058,2369.0436,781.2,4812.5,,D
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,12,945.35,940.1083,449.0158,515.6,1167.925,,E
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,766,468.8,637.6695,598.6414,250.0,750.0,,F
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,92,1125.0,1599.5402,1301.7775,987.05,1238.3,,G
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,141,2234.4,2651.2638,1903.8977,593.8,4687.5,,H
+kategori rekaman A-I (pembanding),Frek_dominan (Hz),,118,250.0,265.4576,103.69,218.8,281.2,,I
+kategori rekaman A-I (pembanding),RMS_event,,1081,0.0354,0.0415,0.031,0.0215,0.0565,,A
+kategori rekaman A-I (pembanding),RMS_event,,1058,0.0394,0.0551,0.0535,0.0267,0.0614,,B
+kategori rekaman A-I (pembanding),RMS_event,,59,0.0922,0.0983,0.0255,0.0838,0.1081,,C
+kategori rekaman A-I (pembanding),RMS_event,,1516,0.034,0.0726,0.0912,0.0185,0.0934,,D
+kategori rekaman A-I (pembanding),RMS_event,,12,0.0594,0.0763,0.038,0.0573,0.0683,,E
+kategori rekaman A-I (pembanding),RMS_event,,766,0.1212,0.1153,0.0952,0.0439,0.1478,,F
+kategori rekaman A-I (pembanding),RMS_event,,92,0.0581,0.0825,0.0599,0.0308,0.1203,,G
+kategori rekaman A-I (pembanding),RMS_event,,141,0.0221,0.0272,0.0126,0.02,0.0289,,H
+kategori rekaman A-I (pembanding),RMS_event,,118,0.1468,0.1434,0.0569,0.1225,0.1842,,I

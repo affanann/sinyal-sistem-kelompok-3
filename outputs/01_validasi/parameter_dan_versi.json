@@ -1,0 +1,40 @@
+{
+  "parameter": {
+    "target_sr_Hz": 16000,
+    "hp_cutoff_Hz": 200.0,
+    "hp_order": 4,
+    "rms_frame": "160 sampel (10.0 ms)",
+    "rms_hop": "80 sampel (5.0 ms)",
+    "ambang": "median + 3.0*MAD (x1,4826)",
+    "min_event_dur_s": 0.005,
+    "fft_n_event": 1024,
+    "snr_levels_dB": [
+      -5,
+      0,
+      5,
+      10
+    ],
+    "n_mixtures": 20,
+    "seed": 42,
+    "sinyal_bersih": "kategori ['A']",
+    "noise": "kategori ['I'] (+ folder Noise jika ada, AWGN jika kosong)",
+    "ss_alphas": [
+      1.0,
+      1.5,
+      2.0
+    ],
+    "ss_alpha_utama": 1.5,
+    "ss_floor": 0.01,
+    "ss_n_fft": 512,
+    "ss_hop": 256,
+    "ss_noise_mode": "persentil",
+    "alpha_uji": 0.05
+  },
+  "versi_pustaka": {
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  }
+}

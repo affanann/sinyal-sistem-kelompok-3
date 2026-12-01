@@ -1,0 +1,10 @@
+﻿Kategori,Nama_kategori,Jumlah_file,Rata2_durasi_s,Total_event,Rata2_event_per_detik,Rata2_RMS_mean,Puncak_RMS_max,Rata2_centroid_Hz
+A,Hama produk simpanan,12,17.0517,1081,5.3393,0.0268,0.5673,3456.5333
+B,Invertebrata tanah,18,13.5217,1058,4.4971,0.0399,0.4727,2574.5278
+C,Stridulasi kumbang kotoran,2,8.77,59,3.3584,0.0219,0.3599,3904.55
+D,Serangga perusak kayu,21,17.8914,1516,4.6205,0.0427,0.6104,3279.5
+E,Serangga pada tanaman,1,10.0,12,1.2,0.0467,0.2167,3312.7
+F,Komunikasi getaran/sayap,28,11.6475,766,2.2283,0.0887,0.8458,1675.5893
+G,Semut & lalat parasitoid,5,10.504,92,1.8107,0.0633,0.6559,2665.74
+H,"Jangkrik, belalang, tonggeret",1,30.05,141,4.6921,0.0153,0.19,2537.1
+I,Derau latar (pembanding),7,17.1429,118,1.0095,0.0644,0.2949,1629.7

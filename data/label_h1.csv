@@ -1,0 +1,13 @@
+﻿File,Spesies,Sensor,Deskripsi_USDA
+A1-dfaccs11.wav,Plodia interpunctella,Akselerometer,"Plodia interpunctella larvae in dry dog food [1147 kb, 30 s] recorded with Bruel and Kjaer accelerometer"
+A10-ptr-l-m4r2f4-2s.wav,Prostephanus truncatus,Mikrofon,"Prostephanus truncatus larvae in maize [727 kB, 10 s] recorded with microphone"
+A11-ptr_adu1-72s.wav,Prostephanus truncatus,Mikrofon,"Prostephanus truncatus adults in maize [822 kB, 11 s] recorded with microphone"
+A12-roachmoves_m54524.wav,Blattella germanica,Mikrofon,"Blattella germanica (German cockroach adult male [692 kB, 35 s] scurrying in a small arena, recorded with small microphone"
+A2-piezimm1.wav,Plodia interpunctella,Piezoelektrik,"Individual Plodia interpunctella larva in dry dog food [489 kB, 10 s] recorded with piezoelectric disk sensor"
+A3-pvdfrw1.wav,Sitophilus oryzae,PVDF,"Sitophilus oryzae larvae (17-18 d old) in wheat kernels [489 kB, 10 s] recorded with PVDF film sensor"
+A4-accelrw.wav,Sitophilus oryzae,Akselerometer,"Sitophilus oryzae larvae (16-17 d old) in wheat kernels [489 kB, 10 s] recorded with Bruel and Kjaer accelerometer"
+A5-w40khzrw1.wav,Sitophilus oryzae,Ultrasonik 40 kHz,"Sitophilus oryzae larvae (16-17 d old) in wheat kernels [489 kB, 10 s] recorded with 40 kHz ultrasonic sensor"
+A6-w30khzrw1.wav,Sitophilus oryzae,Ultrasonik 30 kHz,"Sitophilus oryzae larvae (17-18 d old) in wheat kernels [977 kB, 10 s] recorded with 30 kHz ultrasonic sensor"
+A7-piezorw1.wav,Sitophilus oryzae,Piezoelektrik,"Sitophilus oryzae larvae (16-17 d old) in wheat kernels [977 kB, 10 s] recorded with piezoelectric disk sensor"
+A8-sz-lm3r1_f3-0s.wav,Sitophilus zeamais,Mikrofon,"Sitophilus zeamais larvae in maize [817 kB, 11 s] recorded with microphone"
+A9-sza-mar1f5-0s.wav,Sitophilus zeamais,Mikrofon,"Sitophilus zeamais adults in maize [731 kB, 10 s] recorded with microphone"
